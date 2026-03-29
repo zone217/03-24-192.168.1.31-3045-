@@ -1,0 +1,10 @@
+{
+  "name": "root-workspace",
+  "roots": [
+    "phase1",
+    "phase3",
+    "命盘",
+    "易经",
+    "zone217"
+  ]
+}

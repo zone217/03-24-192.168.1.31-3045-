@@ -1,0 +1,50 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  
+  "theme": "opencode",
+  "model": "opencode/mimo-v2-omni-free",
+  "small_model": "qwen3:4b",
+  "autoupdate": true,
+  
+  "tui": {
+    "scroll_speed": 3,
+    "scroll_acceleration": {
+      "enabled": true
+    }
+  },
+  
+  "provider": {
+    "ollama": {
+      "models": {
+        "deepseek-coder:6.7b": {
+          "name": "DeepSeek Coder"
+        },
+        "codellama:7b": {
+          "name": "Code Llama"
+        },
+        "qwen2.5-coder:7b": {
+          "name": "Qwen2.5 Coder"
+        },
+        "qwen3:4b": {
+          "name": "Qwen3 4B"
+        }
+      }
+    }
+  },
+  
+  "mcp": {
+    "shadcn": {
+      "type": "local",
+      "command": ["npx", "-y", "shadcn@latest", "mcp"],
+      "enabled": true
+    },
+    "context7": {
+      "type": "local",
+      "command": ["npx", "-y", "context7@latest"],
+      "env": {
+        "CONTEXT7_API_KEY": "ctx7sk-deaa89de-3444-4bfb-bbfe-2cf3e0d27751"
+      },
+      "enabled": true
+    }
+  }
+}

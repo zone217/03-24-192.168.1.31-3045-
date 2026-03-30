@@ -1,0 +1,70 @@
+{
+  "skills": {
+    "code-review": {
+      "enabled": true,
+      "path": "workspace/skills/code-review",
+      "version": "1.0.0",
+      "description": "代码审查工具，提供最佳实践和代码质量检查"
+    },
+    "test-generator": {
+      "enabled": true,
+      "path": "workspace/skills/test-generator",
+      "version": "1.0.0",
+      "description": "测试生成工具，自动生成单元测试和集成测试"
+    },
+    "docs-writer": {
+      "enabled": true,
+      "path": "workspace/skills/docs-writer",
+      "version": "1.0.0",
+      "description": "文档生成工具，生成API文档和用户手册"
+    },
+    "git-release": {
+      "enabled": true,
+      "path": "workspace/skills/git-release",
+      "version": "1.0.0",
+      "description": "版本发布工具，管理版本号和发布流程"
+    },
+    "code-translator": {
+      "enabled": true,
+      "path": "workspace/skills/code-translator",
+      "version": "1.0.0",
+      "description": "代码翻译工具，支持Python、JavaScript、Go互转"
+    },
+    "prompt-engineer": {
+      "enabled": true,
+      "path": "workspace/skills/prompt-engineer",
+      "version": "1.0.0",
+      "description": "Prompt工程工具，提供模板和优化技巧"
+    },
+    "chinese-coder": {
+      "enabled": true,
+      "path": "workspace/skills/chinese-coder",
+      "version": "1.0.0",
+      "description": "中文编程规范，提供中英命名和注释指南"
+    },
+    "chinese-classics": {
+      "enabled": true,
+      "path": "workspace/skills/chinese-classics",
+      "version": "1.0.0",
+      "description": "中文典籍处理，提供繁简转换和古典文本工具"
+    },
+    "session-archive": {
+      "enabled": true,
+      "path": "workspace/skills/session-archive",
+      "version": "1.0.0",
+      "description": "会话归档工具，自动归档和清理历史会话"
+    }
+  },
+  "auto_update": true,
+  "load_order": [
+    "session-archive",
+    "code-review",
+    "test-generator",
+    "docs-writer",
+    "git-release",
+    "code-translator",
+    "prompt-engineer",
+    "chinese-coder",
+    "chinese-classics"
+  ]
+}

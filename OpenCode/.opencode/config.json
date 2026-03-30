@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  
+  "theme": "opencode",
+  "model": "zai/glm-4.7-free",
+  "small_model": "qwen3:4b",
+  "autoupdate": true,
+  
+  "provider": {
+    "zai": {
+      "options": {
+        "baseURL": "https://open.bigmodel.cn/api/paas/v4"
+      }
+    }
+  },
+  
+  "tui": {
+    "scroll_speed": 3,
+    "scroll_acceleration": {
+      "enabled": true
+    }
+  }
+}
